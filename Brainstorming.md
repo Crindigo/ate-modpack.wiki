@@ -4,11 +4,19 @@
 
 Smashes plant seeds together to make new plant seeds! This is how plant breeding works now.
 
+## Soul Condenser
+
+Fills morbs with random mobs, maybe requiring other items as catalysts to focus mob types.
+
+## Aura Infuser
+
+Uses materials to infuse different stone types and turn them into silent gems items.
+
 ## Ludicrous Alloy Kiln
 
-Accepts a bunch of inputs to create endgame alloys
+Accepts a bunch of inputs to create endgame alloys.
 
-## Micro Black Hole Fabricator
+## Singularity Fabricator
 
 Lets you get Kerr-less with the fabric of reality by shoving tons of power and compressed material into a small place and seeing what happens.
 
