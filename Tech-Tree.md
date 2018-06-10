@@ -4,11 +4,11 @@
 - Craft pebbles into gravel
 - Scavenge dirt for wood chips
 - Craft dirt furnace
-- Use wood chips as fuel (not very good, but turn chips into mini charcoal)
+- Use wood chips as fuel (not very good, but turn chips into mini charcoal/briquette)
 - Furnace turns pebbles into chalk dust
-- Crushing tub dirt into water
+- Crushing tub dirt into water and sand
 - Turn sand into glass, break glass for shards to make bottle (jeweler's worktable? maybe bottles are more efficient there?)
 - Pick up water with glass bottle
-- Turn quicklime into slaked lime
-- Craft concrete
-- Use concrete to make masonry table, cobblestone now available
+- Turn quicklime into slaked lime, sand+dirt+water into clay
+- Craft concrete and bricks
+- Use concrete/bricks to make masonry table, cobblestone now available
