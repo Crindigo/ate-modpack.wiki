@@ -18,4 +18,4 @@ Not sure how to explain it, maybe giving a shit ton of power and black holes jus
 
 # Custom Items
 
-*Iron-Reinforced Tomato Gear* - it's 4am and i want this to be a part of the pack somehow
+*Iron-Reinforced Tomato Gear* - it's 4am and i want this to be a part of the pack somehow. maybe add pam's and SoL carrot edition?
