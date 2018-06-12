@@ -15,10 +15,11 @@
 
 # Extreme Farming era
 
-- First build cobble furnace for that sweet 3x efficiency boost.
-- Build extraction oven w/ modular machines. Works like coke oven. Put dirt, get 100mb fertile fluid + coarse dirt. IE coke oven does not allow custom output fluids.
+- Craft a stone pickaxe and use that to left-click scavenge bedrock for faster material collection, damages pick. Maybe nerf some of the hand ones.
+- Build cobble furnace for that sweet 3x efficiency boost.
+- Sift dirt in farming worktable for a chance at wheat and grass seeds.
+- Farming worktable + trowel + dirt + grass seed = grass.
+- Build extraction oven w/ modular machines. Works like coke oven. Put grass, get 100mb fertile fluid + coarse dirt. IE coke oven does not allow custom output fluids.
 - Build Tiny Seedling Collider. Takes fuel (briquettes), fertile fluid, and seeds/saplings to create a new seed/sapling.
-- Craft woodchips in cross into a dead bush, combine to get oak sapling.
-- Sift dirt in farming worktable for a chance at wheat seeds. Maybe carrots too.
+- Craft woodchips in cross into a dead bush, collide to get oak sapling.
 - Eventual goal: *the tomato gear*. Common sense has no influence here. This should only be a few levels into the collider's tree, so there's a reason to keep it around for the future.
-- Make grass seeds too. If that doesn't exist in any mod, make it with a custom use function that turns dirt into grass.
