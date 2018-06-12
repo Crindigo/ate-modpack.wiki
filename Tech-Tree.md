@@ -16,6 +16,10 @@
 # Extreme Farming era
 
 - Craft a stone pickaxe and use that to left-click scavenge bedrock for faster material collection, damages pick. Maybe nerf some of the hand ones.
+- Scavenging with pick also returns some kind of "core nugget"
+- Make blacksmith's worktable using core nuggets, stone
+- Turn core nuggets into core ingots, plates
+- Make bucket with core plates
 - Build cobble furnace for that sweet 3x efficiency boost.
 - Sift dirt in farming worktable for a chance at wheat and grass seeds.
 - Farming worktable + trowel + dirt + grass seed = grass.
