@@ -21,5 +21,6 @@
 - Farming worktable + trowel + dirt + grass seed = grass.
 - Build extraction oven w/ modular machines. Works like coke oven. Put grass, get 100mb fertile fluid + coarse dirt. IE coke oven does not allow custom output fluids.
 - Build Tiny Seedling Collider. Takes fuel (briquettes), fertile fluid, and seeds/saplings to create a new seed/sapling.
+- Transferring fluid will be done by basic fluiducts, add an annoying recipe for them in a worktable using stone/glass, later you can use the normal one.
 - Craft woodchips in cross into a dead bush, collide to get oak sapling.
 - Eventual goal: *the tomato gear*. Common sense has no influence here. This should only be a few levels into the collider's tree, so there's a reason to keep it around for the future.
