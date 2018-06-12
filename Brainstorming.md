@@ -2,6 +2,7 @@
 
 - Disable infinite water sources other than Immersive Petroleum aquifers. Buff them to maybe 50mb/t regen, so it can always give 1b/s?
 - Make something that you can scavenge that just makes you exhausted. Punching bag? Good for making yourself hungry.
+- Alchemical fusion core dust + different fruits/veggies for alchemical dusts?
 
 # Modular machines
 
