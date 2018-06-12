@@ -21,3 +21,4 @@
 - Craft woodchips in cross into a dead bush, combine to get oak sapling.
 - Sift dirt in farming worktable for a chance at wheat seeds. Maybe carrots too.
 - Eventual goal: *the tomato gear*. Common sense has no influence here. This should only be a few levels into the collider's tree, so there's a reason to keep it around for the future.
+- Make grass seeds too. If that doesn't exist in any mod, make it with a custom use function that turns dirt into grass.
