@@ -1,3 +1,7 @@
+# Misc
+
+- Disable infinite water sources other than Immersive Petroleum aquifers. Buff them to maybe 50mb/t regen, so it can always give 1b/s?
+
 # Modular machines
 
 ## Tiny Seedling Collider
