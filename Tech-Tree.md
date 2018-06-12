@@ -12,3 +12,12 @@
 - Turn quicklime into slaked lime, sand+dirt+water into clay
 - Craft concrete and bricks
 - Use concrete/bricks to make masonry table, cobblestone now available
+
+# Extreme Farming era
+
+- First build cobble furnace for that sweet 3x efficiency boost.
+- Build extraction oven w/ modular machines. Works like coke oven. Put dirt, get 100mb fertile fluid + coarse dirt. IE coke oven does not allow custom output fluids.
+- Build Tiny Seedling Collider. Takes fuel (briquettes), fertile fluid, and seeds/saplings to create a new seed/sapling.
+- Craft woodchips in cross into a dead bush, combine to get oak sapling.
+- Sift dirt in farming worktable for a chance at wheat seeds. Maybe carrots too.
+- Eventual goal: *the tomato gear*. Common sense has no influence here.
