@@ -15,7 +15,8 @@
 
 # Extreme Farming era
 
-- Craft a stone pickaxe and use that to left-click scavenge bedrock for faster material collection, damages pick. Maybe nerf some of the hand ones.
+- Craft a stone pickaxe and use that to scavenge bedrock for faster pebble collection, damages pick.
+- Also craft a stone shovel for faster dirt and sand collection.
 - Scavenging with pick also returns some kind of "core nugget"
 - Make blacksmith's worktable using core nuggets, stone
 - Turn core nuggets into core ingots, plates
