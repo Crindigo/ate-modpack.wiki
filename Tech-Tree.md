@@ -2,11 +2,11 @@
 
 - Kick and punch some bedrock to get pebbles, dirt, and sand.
 - Craft pebbles into gravel
-- Scavenge dirt for wood chips
+- Scavenge dirt for wood chips and leaves
 - Craft dirt furnace
 - Use wood chips as fuel (not very good, but turn chips into mini charcoal/briquette. remember to add briquette as blast furnace fuel)
 - Furnace turns pebbles into chalk dust
-- Crushing tub dirt into water and sand
+- Crushing tub leaves into water
 - Turn sand into glass, break glass for shards to make bottle (jeweler's worktable? maybe bottles are more efficient there?)
 - Pick up water with glass bottle
 - Turn quicklime into slaked lime, sand+dirt+water into clay
@@ -15,17 +15,19 @@
 
 # Extreme Farming era
 
+- Build cobble furnace for that sweet 3x efficiency boost.
 - Craft a stone pickaxe and use that to scavenge bedrock for faster pebble collection, damages pick.
 - Also craft a stone shovel for faster dirt and sand collection.
-- Scavenging with pick also returns some kind of "core nugget"
-- Make blacksmith's worktable using core nuggets, stone
-- Turn core nuggets into core ingots, plates
+- Scavenging with pick also returns Coremetal Nuggets
+- Craft nuggets into ingots, crushing tub into plates. It's quite malleable.
+- Make blacksmith's worktable using stone and coremetal plates.
 - Make bucket with core plates
-- Build cobble furnace for that sweet 3x efficiency boost.
+- Scavenge leaves with axe for string.
+- Make farming worktable.
 - Sift dirt in farming worktable for a chance at wheat and grass seeds.
 - Farming worktable + trowel + dirt + grass seed = grass.
 - Build extraction oven w/ modular machines. Works like coke oven. Put grass, get 100mb fertile fluid + coarse dirt. IE coke oven does not allow custom output fluids.
 - Build Tiny Seedling Collider. Takes fuel (briquettes), fertile fluid, and seeds/saplings to create a new seed/sapling.
 - Transferring fluid will be done by basic fluiducts, add an annoying recipe for them in a worktable using stone/glass, later you can use the normal one.
 - Craft woodchips in cross into a dead bush, collide to get oak sapling.
-- Eventual goal: *the tomato gear*. Common sense has no influence here. This should only be a few levels into the collider's tree, so there's a reason to keep it around for the future.
+- Eventual goal: *the tomato gear*. Common sense has no influence here. This should only be a few levels into the collider's tree, so there's a reason to keep it around for the future. 5 tomato + coremetal nuggets in corner?
