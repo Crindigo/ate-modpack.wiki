@@ -6,7 +6,7 @@
 - Craft dirt furnace
 - Use wood chips as fuel (not very good, but turn chips into mini charcoal/briquette. remember to add briquette as blast furnace fuel)
 - Furnace turns pebbles into chalk dust
-- Crushing tub leaves into water
+- Crushing tub dirt into water and sand
 - Turn sand into glass, break glass for shards to make bottle (jeweler's worktable? maybe bottles are more efficient there?)
 - Pick up water with glass bottle
 - Turn quicklime into slaked lime, sand+dirt+water into clay
