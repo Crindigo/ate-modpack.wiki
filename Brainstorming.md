@@ -12,11 +12,11 @@ Smashes plant seeds together to make new plant seeds! This is how plant breeding
 
 ## Soul Condenser
 
-Fills morbs with random mobs, maybe requiring other items as catalysts to focus mob types.
+Fills morbs with random mobs, maybe requiring other items as catalysts to focus mob types. Replace with AA empowerer?
 
 ## Aura Infuser
 
-Uses materials to infuse different stone types and turn them into silent gems items.
+Uses materials to infuse different stone types and turn them into silent gems items. Replace with AA empowerer?
 
 ## Ludicrous Alloy Kiln
 
