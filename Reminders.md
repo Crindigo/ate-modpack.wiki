@@ -1,2 +1,3 @@
 - Change harvestcraft gardens to drop 4 items instead of 3
 - add cooking for blockheads, customize sink to not be an infinite water source
+- add descriptions for gardens in JEI to list drops http://crafttweaker.readthedocs.io/en/latest/#Mods/JEI/JEI/
