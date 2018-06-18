@@ -1,0 +1,1 @@
+- Change harvestcraft gardens to drop 4 items instead of 3
