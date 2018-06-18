@@ -42,4 +42,4 @@
 - glass shards and base dust, quartz alchemical dust, becomes nether quartz
 - charcoal and base dust, coal alch dust, coal
 - coal + quartz = black quartz
-- actually additions
+- early actually additions and IE
