@@ -3,6 +3,8 @@
 - Disable infinite water sources other than Immersive Petroleum aquifers. Buff them to maybe 50mb/t regen, so it can always give 1b/s?
 - Make something that you can scavenge that just makes you exhausted. Punching bag? Good for making yourself hungry.
 - Alchemical fusion core dust + different fruits/veggies for alchemical dusts?
+- Need some kind of sanic meme involving silent gem's chaos crystals
+- With SoL carrot, you start at 5 HP and can reach 20, add life infuser recipe taking 15+ hearts?
 
 # Modular machines
 
@@ -12,7 +14,7 @@ Smashes plant seeds together to make new plant seeds! This is how plant breeding
 
 ## Soul Condenser
 
-Fills morbs with random mobs, maybe requiring other items as catalysts to focus mob types. Replace with AA empowerer?
+Fills morbs with random mobs, maybe requiring other items as catalysts to focus mob types. Replace with AA empowerer? Attract specific mobs with their favorite foods. Maybe use the empowerer to create the morbs, and rename the soul condenser to knowledge condenser, making it generate essence usable for auto spawners?
 
 ## Aura Infuser
 
