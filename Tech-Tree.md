@@ -39,3 +39,7 @@
 - In-world sift the gravel for dusts that can be alchemized or condensed
 - alchemy table and condenser can require the tomato gears
 - simple metals: iron, copper, tin, lead
+- glass shards and base dust, quartz alchemical dust, becomes nether quartz
+- charcoal and base dust, coal alch dust, coal
+- coal + quartz = black quartz
+- actually additions
