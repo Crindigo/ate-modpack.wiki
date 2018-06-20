@@ -1,2 +1,1 @@
 - Change AA storage crate to require diamond chest
-- make xnet a requirement for connecting storages to a storage scanner
