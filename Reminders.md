@@ -1,5 +1,2 @@
 - Change AA storage crate to require diamond chest
-- add cooking for blockheads, customize sink to not be an infinite water source
-- add descriptions for gardens in JEI to list drops http://crafttweaker.readthedocs.io/en/latest/#Mods/JEI/JEI/
-- add rftools, rftools control, xnet for mid-late game automation
 - make xnet a requirement for connecting storages to a storage scanner
