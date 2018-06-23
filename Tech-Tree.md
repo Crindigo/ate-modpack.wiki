@@ -40,6 +40,7 @@
 - alchemy table and condenser can require the tomato gears
 - simple metals: iron, copper, tin, lead
 - combine earth and nature (stone dust + foods) to get alchemical dusts
+- only allow condenser to infuse stone to create ore, no crystal fluid
 - iron sifter + chalk = niter, quartz dust
 - charcoal + integrated dynamics squeezer = charcoal dust
 - charcoal dust + quartz dust = black quartz dust
