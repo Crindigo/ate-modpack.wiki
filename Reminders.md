@@ -1,1 +1,2 @@
 - Change AA storage crate to require diamond chest
+- Think about removing blacksmith, mason (?), farming worktable. Just use the tool in a normal crafting grid.
