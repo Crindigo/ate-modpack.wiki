@@ -35,11 +35,17 @@
 # Basic Metallurgy
 
 - In brainstorming stage
+- Build coke oven, let it start making creosote
 - Do something with all the gravel you might have
-- In-world sift the gravel for dusts that can be alchemized or condensed
 - alchemy table and condenser can require the tomato gears
 - simple metals: iron, copper, tin, lead
-- glass shards and base dust, quartz alchemical dust, becomes nether quartz
-- charcoal and base dust, coal alch dust, coal
-- coal + quartz = black quartz
+- combine earth and nature (stone dust + foods) to get alchemical dusts
+- iron sifter + chalk = niter, quartz dust
+- charcoal + integrated dynamics squeezer = charcoal dust
+- charcoal dust + quartz dust = black quartz dust
 - early actually additions and IE
+- atomic reconstructor uses budget redstone
+- power it with IE kinetic gen, either wind or water. make kinetic gen use budget redstone.
+- reconstructor can turn budget redstone into redstone, charcoal into coal
+- AA coal gen can then be crafted
+- blast brick requires bricks, nether brick, curry powder
