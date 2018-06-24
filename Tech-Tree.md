@@ -38,7 +38,7 @@
 - Build coke oven, let it start making creosote
 - Do something with all the gravel you might have
 - alchemy table and condenser can require the tomato gears
-- simple metals: iron, copper, tin, lead
+- simple metals: iron, copper, tin, lead, gold
 - combine earth and nature (stone dust + foods) to get alchemical dusts
 - only allow condenser to infuse stone to create ore, no crystal fluid
 - iron sifter + chalk = niter, quartz dust
@@ -49,4 +49,7 @@
 - power it with IE kinetic gen, either wind or water. make kinetic gen use budget redstone.
 - reconstructor can turn budget redstone into redstone, charcoal into coal
 - AA coal gen can then be crafted
+- make netherrack in fusion table, smelt to nether brick
 - blast brick requires bricks, nether brick, curry powder
+- put steel in empowerer recipe
+- use empowerer + stone dust + diorite + granite + andesite + basalt for Earthen Dust, can make silver, nickel, aluminum (leftover ones at this point are platinum, osmium, iridium, mithril, uranium)
