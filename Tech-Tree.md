@@ -32,7 +32,7 @@
 - Craft woodchips in cross into a dead bush, collide with plants to get other sapling types.
 - Eventual goal: *the tomato gear*. Common sense has no influence here. This should only be a few levels into the collider's tree, so there's a reason to keep it around for the future. 5 tomato + coremetal nuggets in corner?
 
-# Basic Metallurgy
+# Basic Metallurgy, Baby's First Engineering
 
 - In brainstorming stage
 - Build coke oven, let it start making creosote
@@ -44,6 +44,7 @@
 - iron sifter + chalk = niter, quartz dust
 - charcoal + integrated dynamics squeezer = charcoal dust
 - charcoal dust + quartz dust = black quartz dust
+- engineer's worktable for machine crafting
 - early actually additions and IE
 - atomic reconstructor uses budget redstone
 - power it with IE kinetic gen, either wind or water. make kinetic gen use budget redstone.
@@ -52,4 +53,5 @@
 - make netherrack in fusion table, smelt to nether brick
 - blast brick requires bricks, nether brick, redstone
 - put steel in empowerer recipe
+- can make farmer with steel, iron-reinforced tomato gears
 - use empowerer + stone dust + diorite + granite + andesite + basalt for Earthen Dust, can make silver, nickel, aluminum (leftover ones at this point are platinum, osmium, iridium, mithril, uranium)
