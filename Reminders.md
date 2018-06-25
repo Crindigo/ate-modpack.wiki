@@ -1,2 +1,13 @@
 - Change AA storage crate to require diamond chest
-- Think about removing blacksmith, mason (?), farming worktable. Just use the tool in a normal crafting grid.
+- Change ingredients of empowered crystal recipes
+- Change conveyor 
+- Add steel, convert recipes to engineering table:
+  - Lava factory controller
+  - oil generator
+  - bio reactor
+  - leaf eating generator
+  - AA solar panel
+  - heat collector
+  - crusher, double crusher
+  - AA powered furnace
+  
