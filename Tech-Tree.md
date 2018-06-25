@@ -50,6 +50,6 @@
 - reconstructor can turn budget redstone into redstone, charcoal into coal
 - AA coal gen can then be crafted
 - make netherrack in fusion table, smelt to nether brick
-- blast brick requires bricks, nether brick, curry powder
+- blast brick requires bricks, nether brick, redstone
 - put steel in empowerer recipe
 - use empowerer + stone dust + diorite + granite + andesite + basalt for Earthen Dust, can make silver, nickel, aluminum (leftover ones at this point are platinum, osmium, iridium, mithril, uranium)
