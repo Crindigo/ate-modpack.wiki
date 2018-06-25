@@ -5,6 +5,8 @@
 - Alchemical fusion core dust + different fruits/veggies for alchemical dusts?
 - Need some kind of sanic meme involving silent gem's chaos crystals
 - With SoL carrot, you start at 5 HP and can reach 20, add life infuser recipe taking 15+ hearts?
+- Make Ground Trap from Pam's with cow, rabbit, sheep, pig, chicken morbs
+- Make Water Trap from Pam's with Guardian, Squid, Pirate, Parrot
 
 # Modular machines
 
