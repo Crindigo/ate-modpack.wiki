@@ -7,6 +7,10 @@
 - With SoL carrot, you start at 5 HP and can reach 20, add life infuser recipe taking 15+ hearts?
 - Make Ground Trap from Pam's with cow, rabbit, sheep, pig, chicken morbs
 - Make Water Trap from Pam's with Guardian, Squid, Pirate, Parrot
+- forestry casing = 8x bronze plate + steel gear
+- TE machine casing = uses steel and immpetro lubricant
+- industrial foregoing casing =
+- mekanism casing =
 
 # Modular machines
 
