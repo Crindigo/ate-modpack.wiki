@@ -1,6 +1,6 @@
 - Change AA storage crate to require diamond chest
 - Change ingredients of empowered crystal recipes
-- Change conveyor 
+- Look into IE excavator configs. Maybe remove stuff, add new stuff.
 - Add steel, convert recipes to engineering table:
   - Lava factory controller
   - oil generator
