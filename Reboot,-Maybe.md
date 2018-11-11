@@ -8,13 +8,15 @@ The ultimate goal is to combine essences of Hellfire, Heavenshine, Chaos, and Or
 
 **Hellfire**
 
-
+Intense flame & indomitable evil comprise the essence of Hellfire. Key ingredients involve high-level Blood Magic, lots of blood, lava, pyrotheum, XU demonic ingots.
 
 **Heavenshine**
 
+Holy light & the world beyond the sky comprise the essence of Heavenshine. Key ingredients involve high-level Astral Sorcery and materials found in space, probably via mining distant asteroids.
+
 **Chaos**
 
-Elements constantly and repeatedly being ravaged and transformed. Key ingredients of Californium & Neutron Fluid.
+Elements constantly and repeatedly being ravaged and transformed. Key ingredients of Californium & Neutron Fluid, with other technological advancements required to reach them.
 
 **Order**
 
@@ -29,8 +31,10 @@ Massive multiblock which combines all 4 essences to weave a Fabric of Reality. C
 ```
 - CORE/UTILITY:
 - JEI
+- JEI bees
 - Inventory Tweaks
 - Mouse Tweaks
+- Kleeslabs
 
 - CUSTOMIZATION:
 - Crafttweaker
@@ -40,17 +44,24 @@ Massive multiblock which combines all 4 essences to weave a Fabric of Reality. C
 - Modular Machinery
 - Default world generator
 - Scavenge
+- In control
 
 - CONTENT
 - Thermal Foundation
 - Thermal Dynamics
+- Thermal Expansion
+- Earthworks
 - ExtraUtilities (+ custom machines)
 - NuclearCraft
 - Pam's Harvestcraft
 - Forestry
+- Gendustry
 - Storage Drawers
 - Bonsai Trees
 - Better Builders Wands
 - Chisel
 - Cooking for blockheads
+- Blood Magic
+- Astral Sorcery
+- Advanced Rocketry
 ```
