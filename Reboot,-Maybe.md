@@ -65,3 +65,9 @@ Massive multiblock which combines all 4 essences to weave a Fabric of Reality. C
 - Astral Sorcery
 - Advanced Rocketry
 ```
+
+*todo*
+
+- Add tree support for the following:
+- Temperate Fruit Trees: Hazelnut, Pawpaw, Soursop
+- Warm Fruit Trees: Breadfruit, Guava, Jackfruit, Lychee, Passionfruit, Rambutan, and Tamarind
