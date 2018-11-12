@@ -74,4 +74,10 @@ Massive multiblock which combines all 4 essences to weave a Fabric of Reality. C
 
 # Notes
 
+```
 Nether star recipe requires mid-high astral sorcery and blood magic.
+Make Elytra craftable.
+Add Proven Stick and Proven Bronze recipe, make Proven Frame/Grafter craftable.
+Remove iron backpacks.
+Have "Burning Hellfire Essence" which requires going into a Fission Reactor with extreme amounts of cooling to make a usable Hellfire Essence.
+```
