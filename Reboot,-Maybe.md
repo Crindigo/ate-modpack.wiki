@@ -71,3 +71,7 @@ Massive multiblock which combines all 4 essences to weave a Fabric of Reality. C
 - Add tree support for the following:
 - Temperate Fruit Trees: Hazelnut, Pawpaw, Soursop
 - Warm Fruit Trees: Breadfruit, Guava, Jackfruit, Lychee, Passionfruit, Rambutan, and Tamarind
+
+# Notes
+
+Nether star recipe requires mid-high astral sorcery and blood magic.
