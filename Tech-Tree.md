@@ -1,3 +1,9 @@
+- Scavenge bedrock for pebbles, dirt balls
+- Pebbles craft to cobble
+- Scavenge dirt for dead bushes and leaves
+
+***
+
 # Pre-stone era
 
 - Kick and punch some bedrock to get pebbles, dirt, and sand.
