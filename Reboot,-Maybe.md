@@ -40,6 +40,7 @@ Decide not to hand over the fabrics of reality. Gods try to smite you, but the f
 - Mouse Tweaks
 - Kleeslabs
 - The One Probe
+- Better Advancements
 
 - CUSTOMIZATION:
 - Crafttweaker
