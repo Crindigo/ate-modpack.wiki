@@ -87,6 +87,7 @@ Decide not to hand over the fabrics of reality. Gods try to smite you, but the f
 
 - When entering the overworld, run `/time set 18000` (or 114000) and `/gamerule doDaylightCycle false`. Turn it 
   back on when fabric of reality is complete or some other advancement? Goal is to simulate destruction of sun.
+- `/gamerule doMobSpawning false`, `/gamerule doWeatherCycle false`
 - Nether star recipe requires mid-high astral sorcery and blood magic.
 - Make Elytra craftable.
 - Add Proven Stick and Proven Bronze recipe, make Proven Frame/Grafter craftable.
