@@ -26,6 +26,10 @@ The natural world, untouched by humans. Key ingredients of many types of sapling
 
 Massive multiblock which combines all 4 essences to weave a Fabric of Reality. Construction blocks should be rather difficult as it's endgame and only needs to be built once.
 
+**Endgame, True Ending**
+
+Decide not to hand over the fabrics of reality. Gods try to smite you, but the fabrics shield you. ProjectE unlockable (?), new crazy crafting goals unlocked. Feed the Core of Immolation, Core of Ascension, Core of Entropy, Core of Law into the massive Tower of Babylon machine to erase the current reality and create a new one where you are the supreme entity.
+
 # Mods
 
 ```
