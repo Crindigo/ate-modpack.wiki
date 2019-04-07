@@ -63,6 +63,7 @@ Massive multiblock which combines all 4 essences to weave a Fabric of Reality. C
 - Cooking for blockheads
 - Blood Magic
 - Astral Sorcery
+- Botania
 - Advanced Rocketry
 ```
 
