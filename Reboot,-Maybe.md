@@ -60,6 +60,7 @@ Decide not to hand over the fabrics of reality. Gods try to smite you, but the f
 - Earthworks
 - ExtraUtilities (+ custom machines)
 - NuclearCraft
+- Mekanism / Mekanica (remove or nerf turbines a lot. NC has turbines now.)
 - Pam's Harvestcraft
 - Forestry
 - Gendustry
