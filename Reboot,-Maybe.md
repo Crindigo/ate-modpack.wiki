@@ -36,9 +36,10 @@ Decide not to hand over the fabrics of reality. Gods try to smite you, but the f
 - CORE/UTILITY:
 - JEI
 - JEI bees
-- Inventory Tweaks
+- Inventory Tweaks (replace this and mousetweaks w/ InventorySorter?)
 - Mouse Tweaks
 - Kleeslabs
+- The One Probe
 
 - CUSTOMIZATION:
 - Crafttweaker
@@ -49,6 +50,8 @@ Decide not to hand over the fabrics of reality. Gods try to smite you, but the f
 - Default world generator
 - Scavenge
 - In control
+- Patchouli
+- Triumph
 
 - CONTENT
 - Thermal Foundation
