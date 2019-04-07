@@ -73,6 +73,7 @@ Decide not to hand over the fabrics of reality. Gods try to smite you, but the f
 - Astral Sorcery
 - Botania
 - Advanced Rocketry
+- Sky Resources (alchemy table = god altar thing. food + seasoning aka alch dust gives stuff. simple, flavorful, grand, supreme seasoning).
 ```
 
 *todo*
