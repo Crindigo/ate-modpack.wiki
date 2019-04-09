@@ -1,6 +1,19 @@
 # Era 1: The Scavenger
 
-
+- Scavenge bedrock with handaxe for cobble, dirt, sand
+- Scavenge dirt for sticks, clay
+- Craft plank with 3 sticks + clay
+- Make crafting table
+- Make dirt furnace. 5 dirt + 3 cobble?
+- Craft dead bush with 5 sticks in cross pattern
+- Melt dirt in crucible for water
+- Soak dead bush in water for oak sapling
+- Grow tree, use clay shears for leaves
+- Leaves are a better source of water in crucible (since no easy infinite water)
+- Soak dirt + leaves in water for grass
+- coke oven, for charcoal
+- stone furnace, 5 brick + 3 stone + charcoal
+- scavenge grass for seeds + dirt balls?
 - Goal: Wooden hoe, grass, seeds
 
 # Era 2: The Farmer
