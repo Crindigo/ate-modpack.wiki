@@ -5,6 +5,14 @@
 - Craft plank with 3 sticks + clay
 - Make crafting table
 - Make dirt furnace. 5 dirt + 3 cobble?
+- Stone pick gets coremetal nuggets
+- Rock crusher cobble for gravel, then turn into flint
+- low-durability flint+steel made with flint + coremetal ingot
+- in-world fire crafting turns sticks into ash
+- rock crusher sand into chalk
+- chalk + ash = bonemeal
+- bonemeal + clay = porcelain
+- make crucible with porcelain
 - Craft dead bush with 5 sticks in cross pattern
 - Melt dirt in crucible for water
 - Soak dead bush in water for oak sapling
