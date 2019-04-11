@@ -26,7 +26,7 @@
 
 # Era 2: The Farmer
 
-
+- Crude Drill multiblock (stone spike on bottom), uses bit of creosote to get dirt, cobble, gravel, sand, chalk, coremetal
 - Goal: Alchemical Fusion Table (offering table)
 
 # Era 3: The Follower
