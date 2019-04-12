@@ -19,15 +19,21 @@
 - Grow tree, use clay shears for leaves
 - Leaves are a better source of water in crucible (since no easy infinite water)
 - Soak dirt + leaves in water for grass
-- coke oven, for charcoal
+- Forestry to start making charcoal from wood
 - stone furnace, 5 brick + 3 stone + charcoal
 - scavenge grass for seeds + dirt balls?
 - Goal: Wooden hoe, grass, seeds
 
 # Era 2: The Farmer
 
-- Crude Drill multiblock (stone spike on bottom), uses bit of creosote to get dirt, cobble, gravel, sand, chalk, coremetal
-- Goal: Alchemical Fusion Table (offering table)
+- Make immersive engineering hammer with coremetal and materialBinding
+- Can make coremetal plates from 2x coremetal
+- Also can make integrated dynamics squeezer to do 1 coremetal ingot -> 1 plate but slower
+- Make bonsai pots with porcelain, and hoppers+hopping bonsai pots with coremetal plates, automating tree products
+- Coke oven for both charcoal and creosote
+- Crude Drill multiblock (stone spike on bottom), uses bit of creosote to get dirt, cobble, clay, sand, chalk, coremetal. Porcelain channels to move creosote from coke oven to drill. Later: other fuels to make it faster?
+- Another multiblock accepting seed oil (squeezer) + seed types to get a random other seed from a list? same with saplings?
+- Goal: Alchemical Fusion Table (offering table), uses multiple wood types and tomato gear
 
 # Era 3: The Follower
 
