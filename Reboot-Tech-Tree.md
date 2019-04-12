@@ -58,7 +58,7 @@
 
 # Era 4: The Apostate
 
-- Goal: Cores of Immolation, Ascension, Entropy, Law. Tower of Babylon activation. Previous gods become your servants. Key of Creation item.
+- Goal: Cores of Immolation, Ascension, Entropy, Law. Blood, starlight, mana, diesel. Tower of Babylon activation. Previous gods become your servants. Key of Creation item.
 
 # Era 5: The Almighty
 
