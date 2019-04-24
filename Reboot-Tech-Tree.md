@@ -39,6 +39,7 @@
 
 - Following paths intertwine due to the world's destruction throwing forces out of whack, but the goal of each is the 4 essences: Hellfire, Heavenshine, Chaos, Order.
 - Final goal is the Fabric of Reality.
+- Mods used: Embers, Blood Magic, Astral Sorcery, Botania, Modular Machines, Ender IO, Immersive Eng/Petro, Actually Additions, Forestry, PneumaticCraft, Extra Utils
 
 ## Era 3.a: The Path of Shadow
 
@@ -59,6 +60,7 @@
 # Era 4: The Apostate
 
 - Goal: Cores of Immolation, Ascension, Entropy, Law. Blood, starlight, mana, diesel. Tower of Babylon activation. Previous gods become your servants. Key of Creation item.
+- Mods used: Everything from Era 3, plus Extended Crafting, Gendustry, Thermal Expansion, Adv Rocketry, Industrial Foregoing, Mekanica, NuclearCraft
 
 # Era 5: The Almighty
 
