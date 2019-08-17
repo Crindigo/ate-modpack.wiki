@@ -8,10 +8,15 @@ Added mods from previous version:
 - Better with Mods
 - Tech Reborn
 - Tinkers Construct
+- Tinkers Complement
 - RFTools
 - Alchemistry
 - SOL Carrot
 - In control
+- Artisan worktables
+- Advanced mortars
+- Pyrotech
+- Guidebook
 
 Removed mods:
 
@@ -22,6 +27,7 @@ Removed mods:
 - Silents Gems
 - Fast leaf decay (we have bonsai trees)
 - Marble crafting table (tinkers station exists now)
+- Sky resources 2
 
 Config changes:
 
