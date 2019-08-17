@@ -11,7 +11,7 @@ Added mods from previous version:
 - Tinkers Complement
 - RFTools
 - Alchemistry
-- Magneticraft
+- Magneticraft (maybe, since it has its own power system)
 - SOL Carrot
 - In control
 - Artisan worktables
