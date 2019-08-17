@@ -11,6 +11,7 @@ Added mods from previous version:
 - Tinkers Complement
 - RFTools
 - Alchemistry
+- Magneticraft
 - SOL Carrot
 - In control
 - Artisan worktables
