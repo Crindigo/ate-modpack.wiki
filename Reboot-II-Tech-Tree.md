@@ -12,3 +12,6 @@ Replacing Earthworks with Pyrotech.
 - (pyrotech tree for refractory machines)
 - Melt coremetal ore in refractory crucible and soak a masonry brick in it to make coremetal
 - Craft vanilla furnace with refractory bricks, coremetal, charcoal block
+
+Other:
+- Make Crude Drill multiblock and a Coke Oven to power it with creosote. Crude Drill should use MM casings and a coremetal block in the center, EXU spikes as the "drill" component.
