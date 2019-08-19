@@ -7,8 +7,8 @@ Replacing Earthworks with Pyrotech.
 - Scavenge dirt for sticks and plant fiber
 - Craft crude hammer
 - Scavenge bedrock w/ crude hammer for various rock types, flint, dirt, sand
-- Scavenge dirt w/ crude hammer for woodchips, lumps of clay
-- ...
-- Soak dead bush in soaking pot of water to get sapling
-- ...
-- Craft vanilla furnace with refractory bricks, stone, charcoal block
+- Scavenge dirt w/ crude hammer for woodchips, lumps of clay, sapling
+- Scavenge bedrock w/ flint pick for coremetal ore
+- (pyrotech tree for refractory machines)
+- Melt coremetal ore in refractory crucible and soak a masonry brick in it to make coremetal
+- Craft vanilla furnace with refractory bricks, coremetal, charcoal block
